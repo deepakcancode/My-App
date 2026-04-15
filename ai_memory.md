@@ -1,0 +1,13 @@
+<!-- AI-MEMORY -->
+- Date: 2026-04-15
+- Task: Initialize GitHub/Git and make a commit.
+- Decisions:
+  - Repository is already initialized (`git rev-parse --is-inside-work-tree` -> true).
+  - Repository already had one commit (`Initial commit`).
+  - Created this memory file to track actions and enable a new commit.
+- Files touched:
+  - `ai_memory.md` (created)
+- Unfinished TODOs:
+  - Add remote GitHub URL (`git remote add origin <url>`) if user provides repository link.
+- Weird bugs:
+  - None.
